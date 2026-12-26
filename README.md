@@ -1,14 +1,16 @@
 # Hi, I'm Elga Bintang Caputra 👋
 
-### Computational Biology & Bioinformatics Portfolio
+### Software Engineering (SMK RPL) Student · Self-Directed Computational Biology & Bioinformatics Portfolio
 
-I started with a deep curiosity for **Biology**, then pursued **Software Engineering (*Rekayasa Perangkat Lunak / RPL*)** at **SMKN 1 Boyolangu** to learn how to build systems through code. Along the way, I realized I didn't have to choose one over the other—by combining software engineering, mathematical modeling, statistics, and machine learning with biological data, I found my passion in **Computational Biology and Bioinformatics**.
+I am a Vocational High School (*SMK*) student in **Software Engineering (*Rekayasa Perangkat Lunak / RPL*)** at **SMKN 1 Boyolangu, East Java**, with a strong interest in **Bioinformatics and Computational Biology**.
 
-To explore how computation can solve real biological and biomedical problems in Indonesia, I focus on reproducible, end-to-end research projects in **molecular phylogenetics & DNA barcoding** and **antimicrobial resistance (AMR) evolutionary dynamics**—alongside national research in aquatic ecotoxicology (**OPSI 2026**).
+Outside of school, I learn by building **reproducible, self-directed computational projects** using public biological datasets—focusing on clean Python code, data quality auditing, statistical validation, and automated testing (`pytest` / `Snakemake`). Alongside my national student research competition (**OPSI 2026**), this profile documents two focused independent explorations in **COI DNA barcoding & phylogenetics** and **antimicrobial resistance (AMR) modeling**.
+
+> **🎯 Seeking Internship (PKL):** I am currently looking for a **Bioinformatics / Computational Biology internship (PKL)** at Indonesian university laboratories or research institutes (e.g., IPB, UB, BRIN). As an RPL student, I can assist research teams with **Python data pipelines, sequence/data QC, statistical visualization, and interactive dashboards (Streamlit/web)**—and I warmly welcome expert feedback, mentorship, and live technical interviews.
 
 ---
 
-## 🔬 Featured Research Projects (2026 Timeline)
+## 🔬 Featured Independent Projects (2026)
 
 | Project | Timeline (2026) | Domain & Methods | Key Verified Outcomes | Repository / Folder |
 |---|---:|---|---|---|
